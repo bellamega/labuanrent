@@ -1,0 +1,1168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LabuanRent - Car Rental</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-circle"></i>LabuanRent
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">How it works</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">FAQs</a></li>
+                    <li class="nav-item"><button class="btn btn-contact">Contact Us</button></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+<section class="hero-section">
+    <!-- Carousel Background -->
+    <div id="carCarousel" class="carousel slide carousel-background" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="images/labuancar1.jpg" alt="Labuan Car" class="carousel-bg-img">
+            </div>
+            <div class="carousel-item">
+                <img src="images/labuancar2.png" alt="Labuan Car" class="carousel-bg-img">
+            </div>
+            <div class="carousel-item">
+                <img src="images/labuan1.jpg" alt="Labuan Island" class="carousel-bg-img">
+            </div>
+        </div>
+    </div>
+
+    <div class="glow-effect"></div>
+    <div class="container hero-content">
+        <div class="row align-items-center">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+                <div class="hero-badge">
+                    <i class="fa-solid fa-crown"></i>
+                    <span>Trusted car rental</span>
+                </div>
+                <h1 class="hero-title">Find a vehicle that is comfortable for you</h1>
+                <p class="hero-subtitle">Vehicles are the most important thing for your journey to be safe until your destination</p>
+                
+                <div class="user-avatars">
+                    <div class="avatar-group">
+                    <div class="avatar avatar-1" style="background-image: url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&q=80'); background-size: cover; background-position: center;"></div>
+                    <div class="avatar avatar-2" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&q=80'); background-size: cover; background-position: center;"></div>
+                    <div class="avatar avatar-3" style="background-image: url('https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&q=80'); background-size: cover; background-position: center;"></div>
+                </div>
+
+                <div>
+                    <div class="rating-stars mb-1">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <span class="text-white ms-2">4.9</span>
+                </div>
+                <small class="text-secondary">Recommended from 15,000+ Buyers</small>
+            </div>
+</div>
+            </div>
+            <div class="col-lg-6">
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Search Form -->
+    <div class="container">
+        <div class="search-card">
+            <div class="row g-3">
+                <div class="col-lg-3 col-md-6">
+                    <div class="search-input-group">
+                        <i class="bi bi-geo-alt"></i>
+                        <input type="text" id="pickupLocation" placeholder="Pickup Location">
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="search-input-group">
+                        <i class="bi bi-calendar"></i>
+                        <input type="text" id="pickupDate" placeholder="Pickup Date">
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="search-input-group">
+                        <i class="bi bi-clock"></i>
+                        <input type="text" id="pickupTime" placeholder="Pickup Time">
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <button class="btn-search" id="searchBtn">
+                        <i class="bi bi-search me-2"></i>Search
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+    <div class="section-badge">
+        <i class="bi bi-star-fill"></i>
+        <span>WELCOME TO LABUANRENT</span>
+    </div>
+    <div id="aboutCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="images/labuancar3.jpg" alt="White Sports Car" class="about-image">
+            </div>
+            <div class="carousel-item">
+                <img src="images/labuancar4.jpg" alt="Luxury Car" class="about-image">
+            </div>
+            <div class="carousel-item">
+                <img src="images/labuancar5.jpg" alt="Mercedes Car" class="about-image">
+            </div>
+            <div class="carousel-item">
+                <img src="images/labuanmotor1.jpg" alt="Mercedes Car" class="about-image">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#aboutCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#aboutCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+</div>
+                <div class="col-lg-6">
+                    <h2 class="section-title">Trusted and Quality Car Rental Place</h2>
+                    <p class="section-description">
+                        With a solid reputation and known for its reliability in providing high-quality services, labuanRent is known for its reliability in providing high-quality services.
+                    </p>
+                    <div class="row">
+                        <div class="col-4">
+                            <div class="stat-item">
+                                <div class="stat-number">125K+</div>
+                                <div class="stat-label">Active User</div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="stat-item">
+                                <div class="stat-number">15K+</div>
+                                <div class="stat-label">Good Review</div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="stat-item">
+                                <div class="stat-number">20K+</div>
+                                <div class="stat-label">Car Available</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+<section class="why-choose-section">
+    <div class="container">
+        <div class="text-center mb-5">
+            <div class="section-badge">
+                <i class="bi bi-lightning-fill"></i>
+                <span>WHY CHOOSE US</span>
+            </div>
+            <h2 class="section-title">The Best Reasons to Rent With Us</h2>
+            <p class="section-description" style="max-width: 600px; margin: 0 auto;">
+                We provide the best service and quality cars for your rental needs
+            </p>
+        </div>
+
+        <div id="whyCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+            <div class="carousel-inner">
+                <!-- Slide 1 - Safe & Secure -->
+                <div class="carousel-item active">
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-lg-4 col-md-6">
+                            <div class="why-card">
+                                <div class="why-icon">
+                                    <i class="bi bi-shield-check"></i>
+                                </div>
+                                <h3>Safe & Secure</h3>
+                                <p>All our vehicles are regularly maintained and insured for your safety</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 - Best Price -->
+                <div class="carousel-item">
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-lg-4 col-md-6">
+                            <div class="why-card">
+                                <div class="why-icon">
+                                    <i class="bi bi-cash-coin"></i>
+                                </div>
+                                <h3>Best Price</h3>
+                                <p>Competitive pricing with transparent rates, no hidden charges</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 - 24/7 Support -->
+                <div class="carousel-item">
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-lg-4 col-md-6">
+                            <div class="why-card">
+                                <div class="why-icon">
+                                    <i class="bi bi-clock-history"></i>
+                                </div>
+                                <h3>24/7 Support</h3>
+                                <p>Our customer support team is always available to help you</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 4 - Wide Selection -->
+                <div class="carousel-item">
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-lg-4 col-md-6">
+                            <div class="why-card">
+                                <div class="why-icon">
+                                    <i class="bi bi-car-front"></i>
+                                </div>
+                                <h3>Wide Selection</h3>
+                                <p>Choose from a wide variety of vehicles for your needs</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 5 - Easy Pickup -->
+                <div class="carousel-item">
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-lg-4 col-md-6">
+                            <div class="why-card">
+                                <div class="why-icon">
+                                    <i class="bi bi-geo-alt"></i>
+                                </div>
+                                <h3>Easy Pickup</h3>
+                                <p>Multiple locations for convenient pickup and drop-off</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 6 - Award Winning -->
+                <div class="carousel-item">
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-lg-4 col-md-6">
+                            <div class="why-card">
+                                <div class="why-icon">
+                                    <i class="bi bi-award"></i>
+                                </div>
+                                <h3>Award Winning</h3>
+                                <p>Recognized as the best car rental service in the region</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Custom Line Indicators -->
+            <div class="why-line-indicators">
+                <button type="button" data-bs-target="#whyCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#whyCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#whyCarousel" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#whyCarousel" data-bs-slide-to="3"></button>
+                <button type="button" data-bs-target="#whyCarousel" data-bs-slide-to="4"></button>
+                <button type="button" data-bs-target="#whyCarousel" data-bs-slide-to="5"></button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Vehicle Selection Section -->
+<section class="vehicle-section">
+    <div class="container">
+        <div class="text-center mb-5">
+            <div class="section-badge">
+                <i class="bi bi-car-front"></i>
+                <span>OUR FLEET</span>
+            </div>
+            <h2 class="section-title">Choose Your Vehicle</h2>
+            <p class="section-description">
+                We have a wide selection of vehicles to meet your needs
+            </p>
+        </div>
+
+        <div id="vehicleCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+            <div class="carousel-inner">
+                <!-- Slide 1 - Hiace -->
+                <div class="carousel-item active">
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-lg-4 col-md-6">
+                            <div class="vehicle-card">
+                                <div class="vehicle-image">
+                                    <img src="images/hiace.jpg" alt="Hiace" class="img-fluid">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h3>Hiace</h3>
+                                    <div class="vehicle-specs">
+                                        <span><i class="bi bi-people"></i> 5 Seats</span>
+                                        <span><i class="bi bi-speedometer"></i> 250 km/h</span>
+                                    </div>
+                                    <div class="vehicle-specs">
+                                        <span><i class="bi bi-fuel-pump"></i> Electric</span>
+                                        <span><i class="bi bi-gear"></i> Automatic</span>
+                                    </div>
+                                    <div class="vehicle-price">
+                                        <span class="price">$120/day</span>
+                                        <button class="btn-rent">Rent Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 - Toyota Avanza -->
+                <div class="carousel-item">
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-lg-4 col-md-6">
+                            <div class="vehicle-card">
+                                <div class="vehicle-image">
+                                    <img src="images/avanza.jpg" alt="Toyota Avanza" class="img-fluid">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h3>Toyota Avanza</h3>
+                                    <div class="vehicle-specs">
+                                        <span><i class="bi bi-people"></i> 5 Seats</span>
+                                        <span><i class="bi bi-speedometer"></i> 250 km/h</span>
+                                    </div>
+                                    <div class="vehicle-specs">
+                                        <span><i class="bi bi-fuel-pump"></i> Diesel</span>
+                                        <span><i class="bi bi-gear"></i> Automatic</span>
+                                    </div>
+                                    <div class="vehicle-price">
+                                        <span class="price">$90/day</span>
+                                        <button class="btn-rent">Rent Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 - Toyota Innova -->
+                <div class="carousel-item">
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-lg-4 col-md-6">
+                            <div class="vehicle-card">
+                                <div class="vehicle-image">
+                                    <img src="images/innova.jpg" alt="Toyota Innova" class="img-fluid">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h3>Toyota Innova</h3>
+                                    <div class="vehicle-specs">
+                                        <span><i class="bi bi-people"></i> 4 Seats</span>
+                                        <span><i class="bi bi-speedometer"></i> 240 km/h</span>
+                                    </div>
+                                    <div class="vehicle-specs">
+                                        <span><i class="bi bi-fuel-pump"></i> Petrol</span>
+                                        <span><i class="bi bi-gear"></i> Automatic</span>
+                                    </div>
+                                    <div class="vehicle-price">
+                                        <span class="price">$95/day</span>
+                                        <button class="btn-rent">Rent Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 4 - Toyota Alphard -->
+                <div class="carousel-item">
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-lg-4 col-md-6">
+                            <div class="vehicle-card">
+                                <div class="vehicle-image">
+                                    <img src="images/alphard.jpg" alt="Toyota Alphard" class="img-fluid">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h3>Toyota Alphard</h3>
+                                    <div class="vehicle-specs">
+                                        <span><i class="bi bi-people"></i> 5 Seats</span>
+                                        <span><i class="bi bi-speedometer"></i> 210 km/h</span>
+                                    </div>
+                                    <div class="vehicle-specs">
+                                        <span><i class="bi bi-fuel-pump"></i> Petrol</span>
+                                        <span><i class="bi bi-gear"></i> Manual</span>
+                                    </div>
+                                    <div class="vehicle-price">
+                                        <span class="price">$50/day</span>
+                                        <button class="btn-rent">Rent Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 5 - Toyota Raize -->
+                <div class="carousel-item">
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-lg-4 col-md-6">
+                            <div class="vehicle-card">
+                                <div class="vehicle-image">
+                                    <img src="images/raize.jpg" alt="Toyota Raize" class="img-fluid">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h3>Toyota Raize</h3>
+                                    <div class="vehicle-specs">
+                                        <span><i class="bi bi-people"></i> 7 Seats</span>
+                                        <span><i class="bi bi-speedometer"></i> 200 km/h</span>
+                                    </div>
+                                    <div class="vehicle-specs">
+                                        <span><i class="bi bi-fuel-pump"></i> Diesel</span>
+                                        <span><i class="bi bi-gear"></i> Automatic</span>
+                                    </div>
+                                    <div class="vehicle-price">
+                                        <span class="price">$75/day</span>
+                                        <button class="btn-rent">Rent Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 6 - Nissan Altima -->
+                <div class="carousel-item">
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-lg-4 col-md-6">
+                            <div class="vehicle-card">
+                                <div class="vehicle-image">
+                                    <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=400&q=80" alt="Nissan Altima" class="img-fluid">
+                                </div>
+                                <div class="vehicle-info">
+                                    <h3>Nissan Altima</h3>
+                                    <div class="vehicle-specs">
+                                        <span><i class="bi bi-people"></i> 5 Seats</span>
+                                        <span><i class="bi bi-speedometer"></i> 220 km/h</span>
+                                    </div>
+                                    <div class="vehicle-specs">
+                                        <span><i class="bi bi-fuel-pump"></i> Petrol</span>
+                                        <span><i class="bi bi-gear"></i> Automatic</span>
+                                    </div>
+                                    <div class="vehicle-price">
+                                        <span class="price">$65/day</span>
+                                        <button class="btn-rent">Rent Now</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Custom Line Indicators -->
+            <div class="vehicle-line-indicators">
+                <button type="button" data-bs-target="#vehicleCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#vehicleCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#vehicleCarousel" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#vehicleCarousel" data-bs-slide-to="3"></button>
+                <button type="button" data-bs-target="#vehicleCarousel" data-bs-slide-to="4"></button>
+                <button type="button" data-bs-target="#vehicleCarousel" data-bs-slide-to="5"></button>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Rental Packages Section -->
+    <section class="packages-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <div class="section-badge justify-content-center mb-3">
+                    <i class="bi bi-bag-check-fill"></i>
+                    <span>OUR PACKAGES</span>
+                </div>
+                <h2 class="section-title">Choose Your Rental Package</h2>
+                <p class="section-description">Select the perfect package that suits your travel needs and budget</p>
+            </div>
+
+            <!-- Carousel -->
+            <div id="packageCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#packageCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#packageCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#packageCarousel" data-bs-slide-to="2"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    <!-- Slide 1 - Daily -->
+                    <div class="carousel-item active">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-6 col-md-8">
+                                <div class="package-card">
+                                    <div class="package-badge">Popular</div>
+                                    <div class="package-icon">
+                                        <i class="bi bi-calendar-day"></i>
+                                    </div>
+                                    <h3 class="package-title">Daily Rental</h3>
+                                    <div class="package-price">
+                                        <span class="price">$49</span>
+                                        <span class="period">/day</span>
+                                    </div>
+                                    <ul class="package-features">
+                                        <li><i class="bi bi-check-circle-fill"></i> 24 Hours Usage</li>
+                                        <li><i class="bi bi-check-circle-fill"></i> 200 KM Limit</li>
+                                        <li><i class="bi bi-check-circle-fill"></i> Basic Insurance</li>
+                                        <li><i class="bi bi-check-circle-fill"></i> Free Driver</li>
+                                        <li><i class="bi bi-check-circle-fill"></i> 24/7 Support</li>
+                                    </ul>
+                                    <button class="btn-package">Choose Plan</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 - Weekly -->
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-6 col-md-8">
+                                <div class="package-card featured">
+                                    <div class="package-badge featured-badge">Best Value</div>
+                                    <div class="package-icon">
+                                        <i class="bi bi-calendar-week"></i>
+                                    </div>
+                                    <h3 class="package-title">Weekly Rental</h3>
+                                    <div class="package-price">
+                                        <span class="price">$299</span>
+                                        <span class="period">/week</span>
+                                    </div>
+                                    <ul class="package-features">
+                                        <li><i class="bi bi-check-circle-fill"></i> 7 Days Usage</li>
+                                        <li><i class="bi bi-check-circle-fill"></i> Unlimited KM</li>
+                                        <li><i class="bi bi-check-circle-fill"></i> Full Insurance</li>
+                                        <li><i class="bi bi-check-circle-fill"></i> Free Driver</li>
+                                        <li><i class="bi bi-check-circle-fill"></i> Priority Support</li>
+                                        <li><i class="bi bi-check-circle-fill"></i> Free Car Wash</li>
+                                    </ul>
+                                    <button class="btn-package">Choose Plan</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 - Monthly -->
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-6 col-md-8">
+                                <div class="package-card">
+                                    <div class="package-badge">Premium</div>
+                                    <div class="package-icon">
+                                        <i class="bi bi-calendar-month"></i>
+                                    </div>
+                                    <h3 class="package-title">Monthly Rental</h3>
+                                    <div class="package-price">
+                                        <span class="price">$999</span>
+                                        <span class="period">/month</span>
+                                    </div>
+                                    <ul class="package-features">
+                                        <li><i class="bi bi-check-circle-fill"></i> 30 Days Usage</li>
+                                        <li><i class="bi bi-check-circle-fill"></i> Unlimited KM</li>
+                                        <li><i class="bi bi-check-circle-fill"></i> Full Insurance</li>
+                                        <li><i class="bi bi-check-circle-fill"></i> Free Driver</li>
+                                        <li><i class="bi bi-check-circle-fill"></i> VIP Support</li>
+                                        <li><i class="bi bi-check-circle-fill"></i> Free Maintenance</li>
+                                        <li><i class="bi bi-check-circle-fill"></i> Car Replacement</li>
+                                    </ul>
+                                    <button class="btn-package">Choose Plan</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Controls -->
+                <div class="package-line-indicators">
+                    <button type="button" data-bs-target="#packageCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#packageCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#packageCarousel" data-bs-slide-to="2"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ <!-- Destination Packages Section -->
+    <section class="destination-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <div class="section-badge justify-content-center mb-3">
+                    <i class="bi bi-compass-fill"></i>
+                    <span>TOUR DESTINATIONS</span>
+                </div>
+                <h2 class="section-title">Explore Labuan Bajo</h2>
+                <p class="section-description">Discover the beautiful destinations around Labuan Bajo with our tour packages</p>
+            </div>
+
+            <!-- Destination Carousel -->
+            <div id="destinationCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4500">
+                <div class="carousel-inner">
+                    <!-- Slide 1 - Komodo Island -->
+                    <div class="carousel-item active">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8 col-md-10">
+                                <div class="destination-card">
+                                    <div class="destination-image">
+                                        <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=600&q=80" alt="Pulau Komodo">
+                                        <div class="destination-overlay">
+                                            <span class="destination-tag">Most Popular</span>
+                                        </div>
+                                    </div>
+                                    <div class="destination-content">
+                                        <h3 class="destination-title">Pulau Komodo</h3>
+                                        <div class="destination-info">
+                                            <span><i class="bi bi-clock"></i> 1 Hari</span>
+                                            <span><i class="bi bi-geo-alt"></i> 40 km</span>
+                                        </div>
+                                        <p class="destination-description">
+                                            Kunjungi habitat asli Komodo, reptil terbesar di dunia. Trekking melihat komodo dan pemandangan savana yang menakjubkan.
+                                        </p>
+                                        <div class="destination-includes">
+                                            <h5>Termasuk:</h5>
+                                            <ul>
+                                                <li><i class="bi bi-check2"></i> Transport PP</li>
+                                                <li><i class="bi bi-check2"></i> Guide Profesional</li>
+                                                <li><i class="bi bi-check2"></i> Tiket Masuk</li>
+                                                <li><i class="bi bi-check2"></i> Dokumentasi</li>
+                                            </ul>
+                                        </div>
+                                        <div class="destination-footer">
+                                            <div class="destination-price">
+                                                <span class="price-label">Mulai dari</span>
+                                                <span class="price-value">Rp 850K</span>
+                                                <span class="price-unit">/orang</span>
+                                            </div>
+                                            <button class="btn-destination">Book Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 - Pink Beach -->
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8 col-md-10">
+                                <div class="destination-card">
+                                    <div class="destination-image">
+                                        <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=600&q=80" alt="Pink Beach">
+                                        <div class="destination-overlay">
+                                            <span class="destination-tag best-seller">Best Seller</span>
+                                        </div>
+                                    </div>
+                                    <div class="destination-content">
+                                        <h3 class="destination-title">Pink Beach</h3>
+                                        <div class="destination-info">
+                                            <span><i class="bi bi-clock"></i> 1 Hari</span>
+                                            <span><i class="bi bi-geo-alt"></i> 35 km</span>
+                                        </div>
+                                        <p class="destination-description">
+                                            Pantai dengan pasir pink yang langka! Snorkeling di terumbu karang yang indah dan nikmati keindahan alam bawah laut.
+                                        </p>
+                                        <div class="destination-includes">
+                                            <h5>Termasuk:</h5>
+                                            <ul>
+                                                <li><i class="bi bi-check2"></i> Transport PP</li>
+                                                <li><i class="bi bi-check2"></i> Peralatan Snorkeling</li>
+                                                <li><i class="bi bi-check2"></i> Makan Siang</li>
+                                                <li><i class="bi bi-check2"></i> Life Jacket</li>
+                                            </ul>
+                                        </div>
+                                        <div class="destination-footer">
+                                            <div class="destination-price">
+                                                <span class="price-label">Mulai dari</span>
+                                                <span class="price-value">Rp 750K</span>
+                                                <span class="price-unit">/orang</span>
+                                            </div>
+                                            <button class="btn-destination">Book Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 - Padar Island -->
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8 col-md-10">
+                                <div class="destination-card">
+                                    <div class="destination-image">
+                                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80" alt="Pulau Padar">
+                                        <div class="destination-overlay">
+                                            <span class="destination-tag adventure">Adventure</span>
+                                        </div>
+                                    </div>
+                                    <div class="destination-content">
+                                        <h3 class="destination-title">Pulau Padar</h3>
+                                        <div class="destination-info">
+                                            <span><i class="bi bi-clock"></i> 1 Hari</span>
+                                            <span><i class="bi bi-geo-alt"></i> 45 km</span>
+                                        </div>
+                                        <p class="destination-description">
+                                            Hiking ke puncak Padar untuk melihat pemandangan 3 teluk dengan warna air berbeda. Spot foto Instagram terbaik!
+                                        </p>
+                                        <div class="destination-includes">
+                                            <h5>Termasuk:</h5>
+                                            <ul>
+                                                <li><i class="bi bi-check2"></i> Transport PP</li>
+                                                <li><i class="bi bi-check2"></i> Guide Berpengalaman</li>
+                                                <li><i class="bi bi-check2"></i> Tiket Masuk</li>
+                                                <li><i class="bi bi-check2"></i> Air Mineral</li>
+                                            </ul>
+                                        </div>
+                                        <div class="destination-footer">
+                                            <div class="destination-price">
+                                                <span class="price-label">Mulai dari</span>
+                                                <span class="price-value">Rp 900K</span>
+                                                <span class="price-unit">/orang</span>
+                                            </div>
+                                            <button class="btn-destination">Book Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 4 - Manta Point -->
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8 col-md-10">
+                                <div class="destination-card">
+                                    <div class="destination-image">
+                                        <img src="https://images.unsplash.com/photo-1682687220742-aba13b6e50ba?w=600&q=80" alt="Manta Point">
+                                        <div class="destination-overlay">
+                                            <span class="destination-tag diving">Diving</span>
+                                        </div>
+                                    </div>
+                                    <div class="destination-content">
+                                        <h3 class="destination-title">Manta Point</h3>
+                                        <div class="destination-info">
+                                            <span><i class="bi bi-clock"></i> 4-5 Jam</span>
+                                            <span><i class="bi bi-geo-alt"></i> 30 km</span>
+                                        </div>
+                                        <p class="destination-description">
+                                            Berenang bersama Manta Ray raksasa! Pengalaman diving atau snorkeling yang tak terlupakan dengan ikan pari manta.
+                                        </p>
+                                        <div class="destination-includes">
+                                            <h5>Termasuk:</h5>
+                                            <ul>
+                                                <li><i class="bi bi-check2"></i> Boat & Crew</li>
+                                                <li><i class="bi bi-check2"></i> Diving/Snorkel Gear</li>
+                                                <li><i class="bi bi-check2"></i> Underwater Camera</li>
+                                                <li><i class="bi bi-check2"></i> Instructor</li>
+                                            </ul>
+                                        </div>
+                                        <div class="destination-footer">
+                                            <div class="destination-price">
+                                                <span class="price-label">Mulai dari</span>
+                                                <span class="price-value">Rp 1.2JT</span>
+                                                <span class="price-unit">/orang</span>
+                                            </div>
+                                            <button class="btn-destination">Book Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 5 - Cunca Wulang Canyon -->
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8 col-md-10">
+                                <div class="destination-card">
+                                    <div class="destination-image">
+                                        <img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=600&q=80" alt="Cunca Wulang">
+                                        <div class="destination-overlay">
+                                            <span class="destination-tag nature">Nature</span>
+                                        </div>
+                                    </div>
+                                    <div class="destination-content">
+                                        <h3 class="destination-title">Cunca Wulang Canyon</h3>
+                                        <div class="destination-info">
+                                            <span><i class="bi bi-clock"></i> 6-7 Jam</span>
+                                            <span><i class="bi bi-geo-alt"></i> 32 km</span>
+                                        </div>
+                                        <p class="destination-description">
+                                            Air terjun dengan canyon alami yang menakjubkan. Trekking dan berenang di kolam alami yang jernih.
+                                        </p>
+                                        <div class="destination-includes">
+                                            <h5>Termasuk:</h5>
+                                            <ul>
+                                                <li><i class="bi bi-check2"></i> Mobil + Driver</li>
+                                                <li><i class="bi bi-check2"></i> Local Guide</li>
+                                                <li><i class="bi bi-check2"></i> Tiket Masuk</li>
+                                                <li><i class="bi bi-check2"></i> Makan Siang</li>
+                                            </ul>
+                                        </div>
+                                        <div class="destination-footer">
+                                            <div class="destination-price">
+                                                <span class="price-label">Mulai dari</span>
+                                                <span class="price-value">Rp 650K</span>
+                                                <span class="price-unit">/orang</span>
+                                            </div>
+                                            <button class="btn-destination">Book Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 6 - Complete Tour Package -->
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8 col-md-10">
+                                <div class="destination-card featured-destination">
+                                    <div class="destination-image">
+                                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Complete Tour">
+                                        <div class="destination-overlay">
+                                            <span class="destination-tag complete">Complete Tour</span>
+                                        </div>
+                                    </div>
+                                    <div class="destination-content">
+                                        <h3 class="destination-title">Paket Lengkap 3D2N</h3>
+                                        <div class="destination-info">
+                                            <span><i class="bi bi-clock"></i> 3 Hari 2 Malam</span>
+                                            <span><i class="bi bi-geo-alt"></i> All Destination</span>
+                                        </div>
+                                        <p class="destination-description">
+                                            Paket tour lengkap! Kunjungi semua destinasi populer di Labuan Bajo dalam 3 hari. All-inclusive package!
+                                        </p>
+                                        <div class="destination-includes">
+                                            <h5>Termasuk:</h5>
+                                            <ul>
+                                                <li><i class="bi bi-check2"></i> Hotel 2 Malam</li>
+                                                <li><i class="bi bi-check2"></i> All Transport</li>
+                                                <li><i class="bi bi-check2"></i> 6x Makan</li>
+                                                <li><i class="bi bi-check2"></i> Semua Tiket</li>
+                                            </ul>
+                                        </div>
+                                        <div class="destination-footer">
+                                            <div class="destination-price">
+                                                <span class="price-label">Mulai dari</span>
+                                                <span class="price-value">Rp 3.5JT</span>
+                                                <span class="price-unit">/orang</span>
+                                            </div>
+                                            <button class="btn-destination">Book Now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Custom Line Indicators -->
+                <div class="destination-line-indicators">
+                    <button type="button" data-bs-target="#destinationCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#destinationCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#destinationCarousel" data-bs-slide-to="2"></button>
+                    <button type="button" data-bs-target="#destinationCarousel" data-bs-slide-to="3"></button>
+                    <button type="button" data-bs-target="#destinationCarousel" data-bs-slide-to="4"></button>
+                    <button type="button" data-bs-target="#destinationCarousel" data-bs-slide-to="5"></button>
+                </div>
+            </div>
+        </div>
+    
+
+        </div>
+    </section>
+
+
+    <!-- Testimonial Section -->
+    <section class="testimonial-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <div class="section-badge justify-content-center mb-3">
+                    <i class="bi bi-chat-quote-fill"></i>
+                    <span>TESTIMONIALS</span>
+                </div>
+                <h2 class="section-title">What Our Customers Say</h2>
+                <p class="section-description">Real experiences from our satisfied customers around the world</p>
+            </div>
+
+            <!-- Testimonial Carousel -->
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+                <div class="carousel-indicators testimonial-indicators">
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2"></button>
+                    <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="3"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    <!-- Testimonial 1 -->
+                    <div class="carousel-item active">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="testimonial-card">
+                                    <div class="quote-icon">
+                                        <i class="bi bi-quote"></i>
+                                    </div>
+                                    <div class="testimonial-rating mb-3">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "Amazing service! The car was in perfect condition and the booking process was incredibly smooth. LabuanRent made my business trip so much easier. Highly recommended for anyone looking for reliable car rental service!"
+                                    </p>
+                                    <div class="testimonial-author">
+                                        <img src="https://i.pravatar.cc/100?img=12" alt="John Anderson" class="author-image">
+                                        <div class="author-info">
+                                            <h4 class="author-name">John Anderson</h4>
+                                            <p class="author-title">Business Executive</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="testimonial-card">
+                                    <div class="quote-icon">
+                                        <i class="bi bi-quote"></i>
+                                    </div>
+                                    <div class="testimonial-rating mb-3">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "I've used LabuanRent multiple times for family vacations and they never disappoint. The vehicles are always clean, modern, and comfortable. Customer service is top-notch and very responsive!"
+                                    </p>
+                                    <div class="testimonial-author">
+                                        <img src="https://i.pravatar.cc/100?img=47" alt="Sarah Mitchell" class="author-image">
+                                        <div class="author-info">
+                                            <h4 class="author-name">Sarah Mitchell</h4>
+                                            <p class="author-title">Travel Blogger</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="testimonial-card">
+                                    <div class="quote-icon">
+                                        <i class="bi bi-quote"></i>
+                                    </div>
+                                    <div class="testimonial-rating mb-3">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "Best car rental experience ever! The weekly package was perfect for our road trip. Great value for money and excellent vehicle selection. Will definitely use LabuanRent again!"
+                                    </p>
+                                    <div class="testimonial-author">
+                                        <img src="https://i.pravatar.cc/100?img=33" alt="Michael Chen" class="author-image">
+                                        <div class="author-info">
+                                            <h4 class="author-name">Michael Chen</h4>
+                                            <p class="author-title">Software Engineer</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 4 -->
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="testimonial-card">
+                                    <div class="quote-icon">
+                                        <i class="bi bi-quote"></i>
+                                    </div>
+                                    <div class="testimonial-rating mb-3">
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "Professional service from start to finish. The monthly rental package saved me a lot of money. The car was delivered on time and in pristine condition. Couldn't ask for more!"
+                                    </p>
+                                    <div class="testimonial-author">
+                                        <img src="https://i.pravatar.cc/100?img=20" alt="Emily Roberts" class="author-image">
+                                        <div class="author-info">
+                                            <h4 class="author-name">Emily Roberts</h4>
+                                            <p class="author-title">Marketing Manager</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location-section">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5">
+                    <div class="section-badge mb-3">
+                        <i class="bi bi-geo-alt-fill"></i>
+                        <span>FIND US</span>
+                    </div>
+                    <h2 class="section-title">Visit Our Location</h2>
+                    <p class="section-description">
+                        Come visit our office and explore our premium car collection. Our friendly team is ready to assist you with the perfect vehicle for your journey.
+                    </p>
+                    
+                    <div class="location-info">
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="bi bi-geo-alt-fill"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Address</h4>
+                                <p>Jl. Kenari No. 12, Wae Sambi<br>Kec. Langke Rembong, Manggarai, NTT</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="bi bi-telephone-fill"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Phone</h4>
+                                <p>082146116363</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="bi bi-clock-fill"></i>
+                            </div>
+                            <div class="info-content">
+                                <h4>Working Hours</h4>
+                                <p>Mon - Fri: 8:00 AM - 8:00 PM<br>Sat - Sun: 9:00 AM - 6:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="https://maps.google.com/?q=Jl.+Kenari+No.+12+Wae+Sambi+Langke+Rembong+Manggarai+NTT" target="_blank" class="btn-direction">
+                        <i class="bi bi-arrow-right-circle-fill me-2"></i>Get Directions
+                    </a>
+                </div>
+                
+                <div class="col-lg-7">
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.6174339803914!2d-73.98823492346644!3d40.75797113481361!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1703001234567!5m2!1sen!2sus" 
+                            width="100%" 
+                            height="500" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-brand mb-3">
+                        <i class="bi bi-circle"></i>
+                        <span>LabuanRent</span>
+                    </div>
+                    <p class="footer-description">
+                        Your trusted partner for premium car rental services. We provide high-quality vehicles and exceptional customer service.
+                    </p>
+                    <div class="social-links">
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                
+                
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="footer-title">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Terms</a></li>
+                    </ul>
+                </div>
+                
+
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 LabuanRent. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
